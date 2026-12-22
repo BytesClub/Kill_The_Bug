@@ -3,9 +3,9 @@
 int main(void)
 {
   int i = 1;
-  while(i != 0){
+  while(i <= 10){
     printf("%d ", i);
-    i--;
+    i++;
   }
   return 0;
 }
