@@ -1,10 +1,12 @@
 #include <stdio.h>
 
-void main(void) {
-	int a,b;
-	/* TODO 
-	Take two numbers from user and print the output
-	*/
+int main(void) {
+	int a, b;
+	printf("Enter two numbers: ");
+	if (scanf("%d %d", &a, &b) != 2) {
+		printf("Invalid input.\n");
+		return 1;
+	}
+	printf("You entered: %d and %d\n", a, b);
 	return 0;
-	
 }
