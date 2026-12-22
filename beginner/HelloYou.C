@@ -3,8 +3,7 @@
 void main(void)
 {
   char name[30];
-  /* To do */
-   //Take input from user 
+ scanf("%29s", name);
   printf("Hello %s", &name);
   return 0;
 }
