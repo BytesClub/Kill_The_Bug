@@ -2,9 +2,8 @@
 
 void main(void) {
 	int a,b;
-	/* TODO 
-	Take two numbers from user and print the output
-	*/
+	scanf("%d %d" , &a , &b);
+	printf("%d %d" , a , b);
 	return 0;
 	
 }
