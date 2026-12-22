@@ -1,6 +1,6 @@
-#include<stdio.h>
+#include <stdio.h>
 
-int main()
-{
-     printf("LOL");
+int main(){
+    printf("LOL\n");
+    return 0;
 }
