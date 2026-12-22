@@ -1,10 +1,8 @@
 #include <stdio.h>
 
-void main(void) {
-	int a,b;
-	/* TODO 
-	Take two numbers from user and print the output
-	*/
+int main(void) {
+	int a, b;
+	scanf("%d %d", &a, &b);
+	printf("%d %d\n", a, b);
 	return 0;
-	
 }
