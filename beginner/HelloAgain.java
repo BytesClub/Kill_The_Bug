@@ -1,7 +1,7 @@
-class print
+public class HelloAgain
 {
 	public static void main(String args[])
 	{
-		println("Hello World\n");
+		System.out.println("Hello World\n");
 	}
 }
